@@ -20,7 +20,7 @@ I'm a Computer Science & Engineering student at United International University 
 - 🛠️ Built and shipped **Section Lagbe?**, a course-scheduling app that processed 3,000+ requests within its first 24 hours
 - 💻 Comfortable across web (JS/HTML/CSS), Java (JavaFX + Maven), and C/C++ for data structures & algorithms
 - 🧠 Practicing competitive programming and DSA — graphs, hashing, string matching, greedy/DP
-- ⚡ Interested in electronics & robotics (currently exploring an EEG-controlled assistive glove concept)
+- ⚡ Interested in electronics & robotics
 
 ---
 
