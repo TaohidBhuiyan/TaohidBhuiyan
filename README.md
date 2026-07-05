@@ -71,13 +71,12 @@ Team member on **MedDeck**, a medical education simulation platform that generat
 
 ### GitHub Stats
 
-<p align="left">
-  <img src="https://taohid-bhuiyan.vercel.app/api?username=TaohidBhuiyan&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" alt="GitHub Stats" height="165"/>
-  <img src="https://taohid-bhuiyan.vercel.app/api/top-langs/?username=TaohidBhuiyan&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages" height="165"/>
+<p align="center">
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=TaohidBhuiyan&theme=radical&hide_border=true" alt="GitHub Streak" width="70%"/>
 </p>
 
-<p align="left">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=TaohidBhuiyan&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
+<p align="center">
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=TaohidBhuiyan&theme=react-dark&hide_border=true" alt="Contribution Graph" width="90%"/>
 </p>
 
 ---
