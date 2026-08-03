@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0A66C2,100:00599C&height=200&section=header&text=Taohid%20Bhuiyan&fontSize=50&fontColor=ffffff&animation=fadeIn&fontAlignY=35&desc=CSE%20Student%20|%20Building%20Software%20That%20Solves%20Real%20Problems&descAlignY=55&descSize=18" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:7C3AED,100:0A66C2&height=220&section=header&text=Taohid%20Bhuiyan&fontSize=52&fontColor=ffffff&animation=fadeIn&fontAlignY=35&desc=CSE%20Student%20%E2%80%94%20Building%20Full-Stack%20Software%20That%20Solves%20Real%20Problems&descAlignY=58&descSize=18" width="100%"/>
 
 <a href="https://bd.linkedin.com/in/taohid-bhuiyan-7a375b344">
   <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
@@ -8,11 +8,14 @@
 <a href="mailto:taohidbhuiyan54@gmail.com">
   <img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" />
 </a>
-<img src="https://komarev.com/ghpvc/?username=TaohidBhuiyan&style=for-the-badge&color=0A66C2" alt="profile views" />
+<a href="https://sectionlagbe.netlify.app">
+  <img src="https://img.shields.io/badge/Live%20Project-7C3AED?style=for-the-badge&logo=vercel&logoColor=white" />
+</a>
+<img src="https://komarev.com/ghpvc/?username=TaohidBhuiyan&style=for-the-badge&color=7C3AED" alt="profile views" />
 
 <br/><br/>
 
-<img src="https://readme-typing-svg.herokuapp.com/?font=Fira+Code&size=22&pause=1000&color=0A66C2&center=true&vCenter=true&width=600&lines=CSE+Student+%40+UIU;Building+Section+Lagbe%3F;Java+%7C+JavaScript+%7C+C%2B%2B;Learning+DBMS+%26+Backend+Dev" alt="Typing SVG" />
+<img src="https://readme-typing-svg.herokuapp.com/?font=Fira+Code&size=22&pause=1000&color=7C3AED&center=true&vCenter=true&width=650&lines=CSE+Undergraduate+%40+UIU;Building+PortionBridge+%E2%80%94+a+Donation+Platform;Full-Stack%3A+Node.js+%2B+MySQL+%2B+Socket.IO;Java+%7C+JavaScript+%7C+C%2B%2B+%7C+DSA" alt="Typing SVG" />
 
 </div>
 
@@ -20,40 +23,59 @@
 
 ## 👋 About Me
 
-I'm a Computer Science & Engineering student at **United International University (UIU)** who enjoys turning everyday problems into working software — not tutorial projects, but tools real people actually use.
+I'm a Computer Science & Engineering undergraduate at **United International University (UIU)** who likes shipping software real people actually use, not tutorial projects gathering dust in a repo.
 
 ```txt
-🎓 CSE undergrad, UIU
-🛠️  Built & shipped "Section Lagbe?" — 3,000+ requests in its first 24 hours
-💻 Comfortable across Web (JS/HTML/CSS), Java (JavaFX + Maven), C/C++ (DSA)
-🧠 Practicing competitive programming — graphs, hashing, string matching, greedy/DP
-⚡ Interested in electronics & robotics
+🎓  CSE undergrad, UIU
+🛠️   Shipped "Section Lagbe?" — 3,000+ requests in its first 24 hours
+🍲  Building PortionBridge — a full-stack donation & volunteering platform
+💻  Full-stack: Node.js/Express, MySQL, Socket.IO, JWT auth, React
+🧠  Practicing competitive programming — graphs, hashing, greedy/DP
+⚡  Interested in electronics, robotics, and system design
 ```
 
 <br/>
 
 ## 🚀 Featured Projects
 
-<table>
+<table width="100%">
 <tr>
 <td width="50%" valign="top">
 
-### 📅 [Section Lagbe?](https://sectionlagbe.netlify.app)
-A course-scheduling web app for UIU students that generates conflict-free routines with day/time/gap filtering. Runs fully client-side, lets users share schedules via link.
+### 🍲 PortionBridge
+A full-stack platform connecting food/clothing donors with volunteers in real time. Layered Node.js/Express backend (JWT auth with rotating refresh tokens, CSRF protection, MySQL with raw SQL, Socket.IO live chat), a fully modular React frontend, donation lifecycle tracking, mutual ratings, and a live leaderboard.
 
-**3,000+ requests in first 24 hours** 🔥
+`Node.js` `Express` `MySQL` `Socket.IO` `JWT` `React`
+
+</td>
+<td width="50%" valign="top">
+
+### 📅 Section Lagbe?
+A course-scheduling web app for UIU students that generates conflict-free routines with day/time/gap filtering. Runs fully client-side and lets users share schedules via link.
+
+**3,000+ requests in its first 24 hours** 🔥
 
 `JavaScript` `HTML/CSS` `Client-side Processing`
 
 🔗 [Live Demo](https://sectionlagbe.netlify.app)
 
 </td>
+</tr>
+<tr>
 <td width="50%" valign="top">
 
-### 🍲 PortionFX
-A JavaFX desktop app connecting donors and volunteers on a real-time food & clothes donation platform. Custom socket-based server for live chat, MySQL-backed notifications, full admin dashboard.
+### 🎨 Signal Trail Studio
+A canvas-based hand-tracking visual effects app using MediaPipe and vanilla JS — gesture-mapped particle trails with dual-hand tracking, velocity-reactive effects, and multi-pass bloom rendering.
 
-`Java` `JavaFX` `MySQL` `Socket Programming`
+`JavaScript` `MediaPipe` `Canvas API`
+
+</td>
+<td width="50%" valign="top">
+
+### 📊 Sorting Algorithm Visualizer
+An interactive visualizer built on a generator-based algorithm contract, animating six classic sorting algorithms frame-by-frame with `requestAnimationFrame`.
+
+`JavaScript` `HTML5` `CSS3`
 
 </td>
 </tr>
@@ -71,15 +93,18 @@ A JavaFX desktop app connecting donors and volunteers on a real-time food & clot
 ## 🧰 Tech Stack
 
 <p align="left">
+  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" />
+  <img src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white" />
+  <img src="https://img.shields.io/badge/Express-000000?style=for-the-badge&logo=express&logoColor=white" />
+  <img src="https://img.shields.io/badge/React-61DAFB?style=for-the-badge&logo=react&logoColor=black" />
+  <img src="https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white" />
+  <img src="https://img.shields.io/badge/Socket.IO-010101?style=for-the-badge&logo=socketdotio&logoColor=white" />
   <img src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white" />
   <img src="https://img.shields.io/badge/JavaFX-orange?style=for-the-badge&logo=java&logoColor=white" />
   <img src="https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white" />
-  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" />
   <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" />
   <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" />
-  <img src="https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white" />
   <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" />
-  <img src="https://img.shields.io/badge/Maven-C71A36?style=for-the-badge&logo=apachemaven&logoColor=white" />
 </p>
 
 <br/>
@@ -87,10 +112,9 @@ A JavaFX desktop app connecting donors and volunteers on a real-time food & clot
 ## 📚 Currently Learning
 
 - Advanced Data Structures & Algorithms
-- Backend Development
+- Backend system design at scale
 - Spring Boot
-- System Design
-- Databases (DBMS)
+- Database internals & query optimization
 
 <br/>
 
@@ -115,7 +139,6 @@ A JavaFX desktop app connecting donors and volunteers on a real-time food & clot
 
 <i>Open to internships and collaboration — always glad to build something impactful together.</i>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:00599C,100:0A66C2&height=100&section=footer"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0A66C2,100:7C3AED&height=100&section=footer"/>
 
 </div>
-
