@@ -8,9 +8,6 @@
 <a href="mailto:taohidbhuiyan54@gmail.com">
   <img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" />
 </a>
-<a href="https://sectionlagbe.netlify.app">
-  <img src="https://img.shields.io/badge/Live%20Project-7C3AED?style=for-the-badge&logo=vercel&logoColor=white" />
-</a>
 <img src="https://komarev.com/ghpvc/?username=TaohidBhuiyan&style=for-the-badge&color=7C3AED" alt="profile views" />
 
 <br/><br/>
@@ -36,18 +33,35 @@ I'm a Computer Science & Engineering undergraduate at **United International Uni
 
 <br/>
 
-## 🚀 Featured Projects
+## 🚀 Featured Project
 
 <table width="100%">
 <tr>
-<td width="50%" valign="top">
+<td width="100%" valign="top">
 
 ### 🍲 PortionBridge
-A full-stack platform connecting food/clothing donors with volunteers in real time. Layered Node.js/Express backend (JWT auth with rotating refresh tokens, CSRF protection, MySQL with raw SQL, Socket.IO live chat), a fully modular React frontend, donation lifecycle tracking, mutual ratings, and a live leaderboard.
 
-`Node.js` `Express` `MySQL` `Socket.IO` `JWT` `React`
+A full-stack platform connecting food & clothing donors with volunteers in real time. Built end-to-end solo — layered Node.js/Express backend with JWT auth (rotating refresh tokens, CSRF protection), raw-SQL MySQL schema, Socket.IO live chat and notifications, a fully modular React frontend, donation lifecycle tracking, mutual ratings, and a live leaderboard.
+
+<p>
+<img src="https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white" />
+<img src="https://img.shields.io/badge/Express-000000?style=flat-square&logo=express&logoColor=white" />
+<img src="https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white" />
+<img src="https://img.shields.io/badge/Socket.IO-010101?style=flat-square&logo=socketdotio&logoColor=white" />
+<img src="https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=black" />
+<img src="https://img.shields.io/badge/JWT-000000?style=flat-square&logo=jsonwebtokens&logoColor=white" />
+</p>
 
 </td>
+</tr>
+</table>
+
+<br/>
+
+## 🧩 Other Projects
+
+<table width="100%">
+<tr>
 <td width="50%" valign="top">
 
 ### 📅 Section Lagbe?
@@ -58,16 +72,6 @@ A course-scheduling web app for UIU students that generates conflict-free routin
 `JavaScript` `HTML/CSS` `Client-side Processing`
 
 🔗 [Live Demo](https://sectionlagbe.netlify.app)
-
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-
-### 🎨 Signal Trail Studio
-A canvas-based hand-tracking visual effects app using MediaPipe and vanilla JS — gesture-mapped particle trails with dual-hand tracking, velocity-reactive effects, and multi-pass bloom rendering.
-
-`JavaScript` `MediaPipe` `Canvas API`
 
 </td>
 <td width="50%" valign="top">
@@ -119,11 +123,6 @@ An interactive visualizer built on a generator-based algorithm contract, animati
 <br/>
 
 ## 📊 GitHub Stats
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=TaohidBhuiyan&show_icons=true&theme=radical&hide_border=true&count_private=true" width="48%" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=TaohidBhuiyan&layout=compact&theme=radical&hide_border=true" width="40%" />
-</p>
 
 <p align="center">
   <img src="https://github-readme-streak-stats.herokuapp.com/?user=TaohidBhuiyan&theme=radical&hide_border=true" alt="GitHub Streak" width="70%"/>
