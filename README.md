@@ -27,7 +27,7 @@ I'm a Computer Science & Engineering undergraduate at **United International Uni
 🛠️   Shipped "Section Lagbe?" — 3,000+ requests in its first 24 hours
 🍲  Building PortionBridge — a full-stack donation & volunteering platform
 💻  Full-stack: Node.js/Express, MySQL, Socket.IO, JWT auth, React
-🧠  Practicing competitive programming — graphs, hashing, greedy/DP
+🧠  Practicing competitive programming
 ⚡  Interested in electronics, robotics, and system design
 ```
 
