@@ -95,7 +95,7 @@ I'm a **Computer Science & Engineering** undergraduate at **United International
 
 <div align="center">
 
-<img src="https://github-profile-trophy.vercel.app/?username=TaohidBhuiyan&theme=discord&no-frame=true&no-bg=true&margin-w=6&column=7" width="100%" alt="GitHub Trophies"/>
+<img src="https://github-profile-trophy.vercel.app/?username=TaohidBhuiyan&theme=discord&no-frame=true&no-bg=true&margin-w=8&column=7" width="100%" alt="GitHub Trophies"/>
 
 </div>
 
@@ -103,24 +103,46 @@ I'm a **Computer Science & Engineering** undergraduate at **United International
 
 <div align="center">
 
-```
-  ╔══════════════════════════════════════════════════════════════════════════════╗
-  ║   🏅  RECOGNITIONS & AWARDS                                                ║
-  ╠══════════════════════════════════════════════════════════════════════════════╣
-  ║                                                                              ║
-  ║  🥈  2nd Runner-Up   │  Hult Prize · UIU Campus Round (2024-25)            ║
-  ║                       │  MedDeck — AI Medical Simulation Venture            ║
-  ║                                                                              ║
-  ║  🥉  3rd Runner-Up   │  UIU CSE Project Show · Hardware & Robotics (2026)  ║
-  ║                       │  RuBiSTa — Autonomous Farming Robot                 ║
-  ║                                                                              ║
-  ║  ⭐  Shortlisted      │  Bangladesh ICT & Innovation Awards (BIIN) 2026     ║
-  ║      Innovator        │  Recognized among top innovators nationwide          ║
-  ║                                                                              ║
-  ╚══════════════════════════════════════════════════════════════════════════════╝
-```
+<table border="0" cellspacing="0" cellpadding="20">
+<tr>
+
+<td align="center" width="300">
+<img src="https://img.shields.io/badge/-%F0%9F%A5%88%202nd%20Runner--Up-silver?style=for-the-badge&labelColor=1a1a2e&color=C0C0C0" /><br/><br/>
+<b>Hult Prize · UIU Campus Round</b><br/>
+<sub>2024 – 25</sub><br/><br/>
+<img src="https://img.shields.io/badge/Project-MedDeck-7C3AED?style=flat-square&logo=openai&logoColor=white" /><br/>
+<img src="https://img.shields.io/badge/AI%20Medical%20Simulation%20Venture-0A66C2?style=flat-square" /><br/><br/>
+<img src="https://img.shields.io/badge/SDG%204-Quality%20Education-4CAF50?style=flat-square" />
+</td>
+
+<td align="center" width="10"><img src="https://img.shields.io/badge/ - -333?style=flat-square" height="160"/></td>
+
+<td align="center" width="300">
+<img src="https://img.shields.io/badge/-%F0%9F%A5%89%203rd%20Runner--Up-cd7f32?style=for-the-badge&labelColor=1a1a2e&color=CD7F32" /><br/><br/>
+<b>UIU CSE Project Show</b><br/>
+<sub>Summer 2026</sub><br/><br/>
+<img src="https://img.shields.io/badge/Project-RuBiSTa-FF6B6B?style=flat-square&logo=arduino&logoColor=white" /><br/>
+<img src="https://img.shields.io/badge/Autonomous%20Farming%20Robot-333?style=flat-square" /><br/><br/>
+<img src="https://img.shields.io/badge/Track-Hardware%20%26%20Robotics-00979D?style=flat-square" />
+</td>
+
+<td align="center" width="10"><img src="https://img.shields.io/badge/ - -333?style=flat-square" height="160"/></td>
+
+<td align="center" width="300">
+<img src="https://img.shields.io/badge/-%E2%AD%90%20Shortlisted%20Innovator-gold?style=for-the-badge&labelColor=1a1a2e&color=FFD700" /><br/><br/>
+<b>Bangladesh ICT &amp; Innovation Awards</b><br/>
+<sub>BIIN 2026</sub><br/><br/>
+<img src="https://img.shields.io/badge/National-Recognition-FFD700?style=flat-square&logoColor=black" /><br/>
+<img src="https://img.shields.io/badge/Top%20Innovators%20Nationwide-333?style=flat-square" /><br/><br/>
+<img src="https://img.shields.io/badge/🇧🇩%20Bangladesh-ICT%20Ecosystem-006A4E?style=flat-square" />
+</td>
+
+</tr>
+</table>
 
 </div>
+
+<br/>
 
 <details>
 <summary><b>📖 Award Project Details — Click to Expand</b></summary>
@@ -277,31 +299,40 @@ Generator-based visualizer animating **6 classic sorting algorithms** frame-by-f
 
 ---
 
-## 💡 The Thought That Drives Me
+## 🧭 My Dev Creed
 
 <div align="center">
 
-```
-  ┌──────────────────────────────────────────────────────────────────────────────┐
-  │                                                                              │
-  │   " We have seen that computer programming is an art, because it applies    │
-  │     accumulated knowledge to the world, because it requires skill and        │
-  │     ingenuity, and especially because it produces objects of beauty. "       │
-  │                                                                              │
-  │                                                      — Donald E. Knuth       │
-  │                                                                              │
-  └──────────────────────────────────────────────────────────────────────────────┘
-```
-
-<br/>
-
-| 🧭 How I Work | 🔍 What it means |
-|:---|:---|
-| **Ship early. Refine always.** | Real-world feedback beats infinite planning |
-| **Depth before breadth** | Understand the system, not just the syntax |
-| **Code is a craft** | Written for humans first, machines second |
-| **Build with purpose** | Every line of code should solve a real problem |
-| **Fail fast. Learn faster.** | Broken experiments are still experiments |
+<table border="0" cellpadding="14">
+<tr>
+<td align="center" width="220">
+<img src="https://img.shields.io/badge/🚢-Ship%20Early-7C3AED?style=for-the-badge&labelColor=1a1a2e"/><br/>
+<sub>Real-world feedback beats<br/>infinite planning</sub>
+</td>
+<td align="center" width="220">
+<img src="https://img.shields.io/badge/🎯-Depth%20First-0A66C2?style=for-the-badge&labelColor=1a1a2e"/><br/>
+<sub>Understand the system,<br/>not just the syntax</sub>
+</td>
+<td align="center" width="220">
+<img src="https://img.shields.io/badge/🛠️-Code%20is%20Craft-4F46E5?style=for-the-badge&labelColor=1a1a2e"/><br/>
+<sub>Written for humans first,<br/>machines second</sub>
+</td>
+</tr>
+<tr>
+<td align="center" width="220">
+<img src="https://img.shields.io/badge/🎯-Build%20with%20Purpose-6D28D9?style=for-the-badge&labelColor=1a1a2e"/><br/>
+<sub>Every line of code should<br/>solve a real problem</sub>
+</td>
+<td align="center" width="220">
+<img src="https://img.shields.io/badge/⚡-Fail%20Fast-FF6B6B?style=for-the-badge&labelColor=1a1a2e"/><br/>
+<sub>Broken experiments are<br/>still experiments</sub>
+</td>
+<td align="center" width="220">
+<img src="https://img.shields.io/badge/🔁-Refine%20Always-2563EB?style=for-the-badge&labelColor=1a1a2e"/><br/>
+<sub>Good software is never done —<br/>it evolves</sub>
+</td>
+</tr>
+</table>
 
 </div>
 
@@ -378,15 +409,11 @@ Generator-based visualizer animating **6 classic sorting algorithms** frame-by-f
 
 <br/>
 
-<img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=tokyonight" width="70%" alt="Random Dev Quote"/>
-
-<br/><br/>
-
 ```
-  ════════════════════════════════════════════════════════
+  ════════════════════════════════════════════════════════════
    Open to internships, collaborations & building things 
    that actually matter. Let's create something great 🤝
-  ════════════════════════════════════════════════════════
+  ════════════════════════════════════════════════════════════
 ```
 
 <br/>
