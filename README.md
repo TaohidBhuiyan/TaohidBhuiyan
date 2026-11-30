@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:7C3AED,30:6D28D9,70:2563EB,100:0A66C2&height=260&section=header&text=Taohid%20Bhuiyan&fontSize=62&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=CSE%20Undergraduate%20%E2%80%94%20Full-Stack%20Developer%20%E2%80%94%20Innovator&descAlignY=58&descSize=19&descColor=e0e7ff" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:7C3AED,30:6D28D9,70:2563EB,100:0A66C2&height=270&section=header&text=Taohid%20Bhuiyan&fontSize=65&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=CSE%20Undergraduate%20%7C%20Full-Stack%20Developer%20%7C%20Robotics%20Innovator&descAlignY=57&descSize=19&descColor=e0e7ff" width="100%"/>
 
 </div>
 
@@ -15,44 +15,77 @@
 
 <br/>
 
-<img src="https://readme-typing-svg.herokuapp.com/?font=Fira+Code&weight=600&size=24&pause=1000&color=7C3AED&center=true&vCenter=true&width=750&height=60&lines=Hey+there!+I'm+Taohid+%F0%9F%91%8B;CSE+Undergraduate+%40+UIU%2C+Bangladesh;Full-Stack+Dev+%7C+Robotics+Enthusiast;Hult+Prize+%7C+ICT+Innovation+Awardee+%F0%9F%8F%86;Building+software+that+matters+%F0%9F%9A%80" alt="Typing SVG" />
+<img src="https://readme-typing-svg.herokuapp.com/?font=Fira+Code&weight=700&size=24&pause=1200&color=7C3AED&center=true&vCenter=true&width=800&height=60&lines=Hey+there!+I'm+Taohid+%F0%9F%91%8B;CSE+Undergraduate+%40+UIU%2C+Bangladesh;Full-Stack+Dev+%7C+Robotics+%7C+Embedded+Systems;Hult+Prize+Finalist+%F0%9F%8F%86+%7C+BIIN+2026+Shortlistee;I+don't+just+write+code+%E2%80%94+I+engineer+solutions+%F0%9F%9A%80" alt="Typing SVG" />
 
 </div>
 
 <br/>
 
----
-
 <img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%">
 
-## <img src="https://media.giphy.com/media/WUlplcMpOCEmTGBtBW/giphy.gif" width="40"> &nbsp;About Me
+## <img src="https://media.giphy.com/media/WUlplcMpOCEmTGBtBW/giphy.gif" width="38"> &nbsp;About Me
 
-<img align="right" src="https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif" width="280" alt="coding gif"/>
+<img align="right" src="https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif" width="290" alt="coding gif" style="border-radius:12px"/>
 
 I'm a **Computer Science & Engineering** undergraduate at **United International University (UIU)** who ships software real people actually use — not tutorial projects gathering dust in a repo.
 
 <br/>
 
 ```yaml
-Name        : Taohid Bhuiyan
-University  : United International University (UIU)
-Major       : Computer Science & Engineering
-Role        : UGA — Electronics Lab (EEE 2124)  [Currently]
-Focus       : Full-Stack Development & Robotics
-Passion     : Building impactful, production-grade software
+╔═══════════════════════════════════════════╗
+║           whoami                          ║
+╠═══════════════════════════════════════════╣
+║  Name       : Taohid Bhuiyan             ║
+║  University : UIU, Bangladesh            ║
+║  Role (Now) : UGA — EEE Electronics Lab  ║
+║  Domain     : Full-Stack + Robotics      ║
+║  Status     : Building & Competing 🔥    ║
+╚═══════════════════════════════════════════╝
 ```
 
 <br/>
 
-- 🔭 &nbsp;Currently building **PortionBridge** — a full-stack donation & volunteering platform
-- ⚡ &nbsp;Shipped **"Section Lagbe?"** — 3,000+ requests in its first 24 hours
-- 🤖 &nbsp;Interested in **Electronics, Robotics & System Design**
-- 🧠 &nbsp;Active **Competitive Programmer**
-- 🏆 &nbsp;**Hult Prize Finalist** | **BIIN 2026 Shortlistee**
-- 💬 &nbsp;Ask me about anything **Full-Stack, DSA, or Robotics**
-- 🌐 &nbsp;Portfolio → [taohidbhuiyan.vercel.app](https://taohidbhuiyan.vercel.app/)
+- 🔭 &nbsp;Currently building **PortionBridge** — a full-stack donation platform
+- ⚡ &nbsp;Shipped **"Section Lagbe?"** — 🔥 3,000+ requests in its first 24 hours
+- 🤖 &nbsp;Passionate about **Electronics, Robotics & Embedded Systems**
+- 🧠 &nbsp;Active **Competitive Programmer** — always solving, always improving
+- 🏆 &nbsp;**Hult Prize Finalist** · **UIU Project Show Runner-Up** · **BIIN 2026 Shortlistee**
+- 🌐 &nbsp;Portfolio → **[taohidbhuiyan.vercel.app](https://taohidbhuiyan.vercel.app/)**
 
 <br clear="right"/>
+
+<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%">
+
+---
+
+## 🎯 By the Numbers
+
+<div align="center">
+
+<table>
+<tr>
+<td align="center" width="200">
+<img src="https://img.shields.io/badge/3%2C000%2B-Requests%20in%2024h-FF6B6B?style=for-the-badge&logoColor=white"/>
+<br/><sub><b>Section Lagbe? Launch</b></sub>
+</td>
+<td align="center" width="200">
+<img src="https://img.shields.io/badge/3-Awards%20Won-FFD700?style=for-the-badge&logoColor=black"/>
+<br/><sub><b>Honors & Recognitions</b></sub>
+</td>
+<td align="center" width="200">
+<img src="https://img.shields.io/badge/2-AI%2FRobotics%20Projects-7C3AED?style=for-the-badge&logoColor=white"/>
+<br/><sub><b>MedDeck + RuBiSTa</b></sub>
+</td>
+<td align="center" width="200">
+<img src="https://img.shields.io/badge/1-Solo%20Full--Stack%20App-0A66C2?style=for-the-badge&logoColor=white"/>
+<br/><sub><b>PortionBridge (End-to-End)</b></sub>
+</td>
+</tr>
+</table>
+
+</div>
+
+<br/>
 
 <img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%">
 
@@ -71,55 +104,50 @@ Passion     : Building impactful, production-grade software
 <div align="center">
 
 ```
-╔══════════════════════════════════════════════════════════════════════════════════╗
-║                           🏅  RECOGNITIONS & AWARDS                            ║
-╚══════════════════════════════════════════════════════════════════════════════════╝
+  ╔══════════════════════════════════════════════════════════════════════════════╗
+  ║   🏅  RECOGNITIONS & AWARDS                                                ║
+  ╠══════════════════════════════════════════════════════════════════════════════╣
+  ║                                                                              ║
+  ║  🥈  2nd Runner-Up   │  Hult Prize · UIU Campus Round (2024-25)            ║
+  ║                       │  MedDeck — AI Medical Simulation Venture            ║
+  ║                                                                              ║
+  ║  🥉  3rd Runner-Up   │  UIU CSE Project Show · Hardware & Robotics (2026)  ║
+  ║                       │  RuBiSTa — Autonomous Farming Robot                 ║
+  ║                                                                              ║
+  ║  ⭐  Shortlisted      │  Bangladesh ICT & Innovation Awards (BIIN) 2026     ║
+  ║      Innovator        │  Recognized among top innovators nationwide          ║
+  ║                                                                              ║
+  ╚══════════════════════════════════════════════════════════════════════════════╝
 ```
 
 </div>
 
-<table align="center" width="100%">
-<thead>
-<tr>
-<th align="center">Medal</th>
-<th align="left">Achievement</th>
-<th align="left">Platform / Event</th>
-<th align="center">Year</th>
-</tr>
-</thead>
-<tbody>
-<tr>
-<td align="center">🥈</td>
-<td><strong>2nd Runner-Up</strong><br/><sub>MedDeck — AI Medical Simulation Venture</sub></td>
-<td><strong>Hult Prize · UIU Campus Round</strong></td>
-<td align="center">2024–25</td>
-</tr>
-<tr>
-<td align="center">🥉</td>
-<td><strong>3rd Runner-Up</strong><br/><sub>RuBiSTa — Autonomous Farming Robot · Hardware & Robotics Track</sub></td>
-<td><strong>UIU CSE Project Show</strong></td>
-<td align="center">Summer 2026</td>
-</tr>
-<tr>
-<td align="center">⭐</td>
-<td><strong>Shortlisted Innovator</strong><br/><sub>Recognized among top innovators nationwide</sub></td>
-<td><strong>Bangladesh ICT & Innovation Awards (BIIN)</strong></td>
-<td align="center">2026</td>
-</tr>
-</tbody>
-</table>
-
-<br/>
-
 <details>
-<summary><b>📖 Project Details — Click to Expand</b></summary>
+<summary><b>📖 Award Project Details — Click to Expand</b></summary>
 <br/>
 
-> 🤖 **MedDeck** — An AI-powered medical simulation platform that generates infinite, randomized patient cases (symptoms, history, lab reports) for risk-free clinical diagnosis practice. Targeted at medical students globally — aligned with **SDG 4: Quality Education**.
+> 🤖 **MedDeck** — An AI-powered medical simulation platform generating infinite patient cases (symptoms, history, lab reports) for risk-free clinical diagnosis practice — aligned with **SDG 4: Quality Education**.
 
-> 🌾 **RuBiSTa** — A fully autonomous farming robot built from the ground up using embedded systems and real-time sensor fusion. Designed to reduce manual labor in agricultural settings with precision navigation and robotic actuation.
+> 🌾 **RuBiSTa** — A fully autonomous farming robot built from the ground up using embedded systems, sensor fusion, and real-time control. Designed to reduce agricultural manual labor with precision actuation and navigation.
 
 </details>
+
+<br/>
+
+<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%">
+
+---
+
+## ⚒️ What's on My Forge
+
+> *Things I'm actively building, breaking, and rebuilding better* 🔥
+
+```
+  PortionBridge (Full-Stack Platform)   ████████████▒▒▒▒   75%  🔨 Active
+  Personal Portfolio v2                 ████████▒▒▒▒▒▒▒▒   50%  🎨 Designing
+  RuBiSTa v2 (Upgraded Robot)           █████▒▒▒▒▒▒▒▒▒▒▒   32%  🤖 Hardware
+  Section Lagbe? 2.0                    ████▒▒▒▒▒▒▒▒▒▒▒▒   25%  💡 Planning
+```
 
 <br/>
 
@@ -133,19 +161,19 @@ Passion     : Building impactful, production-grade software
 
 <table width="100%">
 <tr>
-<td valign="top" width="100%">
+<td valign="top">
 
-### 🍲 PortionBridge &nbsp; <a href="#"><img src="https://img.shields.io/badge/Status-In%20Progress-orange?style=flat-square"/></a>
+### 🍲 PortionBridge &nbsp;<a href="#"><img src="https://img.shields.io/badge/Status-In%20Progress-orange?style=flat-square"/></a>
 
 A **production-grade full-stack platform** connecting food & clothing donors with volunteers in real time. Built end-to-end solo — layered Node.js/Express backend with JWT auth (rotating refresh tokens, CSRF protection), raw-SQL MySQL schema, Socket.IO live chat and notifications, a fully modular React frontend, donation lifecycle tracking, mutual ratings, and a live leaderboard.
 
 <p>
-<img src="https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white" />
-<img src="https://img.shields.io/badge/Express-000000?style=flat-square&logo=express&logoColor=white" />
-<img src="https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white" />
-<img src="https://img.shields.io/badge/Socket.IO-010101?style=flat-square&logo=socketdotio&logoColor=white" />
-<img src="https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=black" />
-<img src="https://img.shields.io/badge/JWT-000000?style=flat-square&logo=jsonwebtokens&logoColor=white" />
+<img src="https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white"/>
+<img src="https://img.shields.io/badge/Express-000000?style=flat-square&logo=express&logoColor=white"/>
+<img src="https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white"/>
+<img src="https://img.shields.io/badge/Socket.IO-010101?style=flat-square&logo=socketdotio&logoColor=white"/>
+<img src="https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=black"/>
+<img src="https://img.shields.io/badge/JWT-000000?style=flat-square&logo=jsonwebtokens&logoColor=white"/>
 </p>
 
 </td>
@@ -161,11 +189,11 @@ A **production-grade full-stack platform** connecting food & clothing donors wit
 <td width="50%" valign="top">
 
 ### 📅 Section Lagbe?
-Smart course-scheduling tool for **UIU students** generating conflict-free routines with day/time/gap filtering. Runs fully client-side.
+Smart course-scheduling tool for UIU students — conflict-free routines, day/time/gap filtering, shareable links. Fully client-side.
 
 **🔥 3,000+ requests in its first 24 hours**
 
-`JavaScript` &nbsp; `HTML/CSS` &nbsp; `Client-side`
+`JavaScript` &nbsp;`HTML/CSS` &nbsp;`Client-side`
 
 🔗 [Live Demo](https://sectionlagbe.netlify.app)
 
@@ -173,9 +201,9 @@ Smart course-scheduling tool for **UIU students** generating conflict-free routi
 <td width="50%" valign="top">
 
 ### 📊 Sorting Algorithm Visualizer
-Generator-based algorithm visualizer, animating **6 classic sorting algorithms** frame-by-frame with `requestAnimationFrame`. Clean, smooth, and educational.
+Generator-based visualizer animating **6 classic sorting algorithms** frame-by-frame with `requestAnimationFrame`. Smooth, clean, educational.
 
-`JavaScript` &nbsp; `HTML5` &nbsp; `CSS3`
+`JavaScript` &nbsp;`HTML5` &nbsp;`CSS3`
 
 🔗 [View Project](https://github.com/TaohidBhuiyan/Interactive-Sorting-Visualizer)
 
@@ -193,7 +221,7 @@ Generator-based algorithm visualizer, animating **6 classic sorting algorithms**
 
 <div align="center">
 
-**Languages**
+**⌨️ Languages**
 
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
 ![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
@@ -201,7 +229,7 @@ Generator-based algorithm visualizer, animating **6 classic sorting algorithms**
 ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
 ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
 
-**Backend & Databases**
+**🖥️ Backend & Database**
 
 ![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
 ![Express](https://img.shields.io/badge/Express-000000?style=for-the-badge&logo=express&logoColor=white)
@@ -209,23 +237,37 @@ Generator-based algorithm visualizer, animating **6 classic sorting algorithms**
 ![Socket.IO](https://img.shields.io/badge/Socket.IO-010101?style=for-the-badge&logo=socketdotio&logoColor=white)
 ![JWT](https://img.shields.io/badge/JWT-000000?style=for-the-badge&logo=jsonwebtokens&logoColor=white)
 
-**Frontend & UI**
+**🎨 Frontend & UI**
 
 ![React](https://img.shields.io/badge/React-61DAFB?style=for-the-badge&logo=react&logoColor=black)
 ![JavaFX](https://img.shields.io/badge/JavaFX-orange?style=for-the-badge&logo=java&logoColor=white)
 
-**Hardware & Embedded**
+**🤖 Hardware & Embedded**
 
 ![Arduino](https://img.shields.io/badge/Arduino-00979D?style=for-the-badge&logo=arduino&logoColor=white)
 ![Raspberry Pi](https://img.shields.io/badge/Raspberry%20Pi-C51A4A?style=for-the-badge&logo=raspberry-pi&logoColor=white)
 
-**Tools & Platforms**
+**🛠️ Tools & Platforms**
 
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
 ![GitHub](https://img.shields.io/badge/GitHub-171515?style=for-the-badge&logo=github&logoColor=white)
 ![VS Code](https://img.shields.io/badge/VS%20Code-007ACC?style=for-the-badge&logo=visual-studio-code&logoColor=white)
 ![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white)
 ![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
+
+<br/>
+
+**📊 Skill Proficiency**
+
+```
+  JavaScript / Node.js    ██████████████████░░   90%
+  Java / JavaFX           ████████████████░░░░   80%
+  C++ / DSA               ███████████████░░░░░   75%
+  React / Frontend        ██████████████░░░░░░   70%
+  MySQL / Databases       █████████████████░░░   85%
+  Embedded / Arduino      ████████████░░░░░░░░   60%
+  System Design           ███████████░░░░░░░░░   55%
+```
 
 </div>
 
@@ -235,29 +277,52 @@ Generator-based algorithm visualizer, animating **6 classic sorting algorithms**
 
 ---
 
-## ⚡ Dev Philosophy
+## 💡 The Thought That Drives Me
 
 <div align="center">
 
 ```
-╔══════════════════════════════════════════════════════════════════════╗
-║                                                                      ║
-║   "Don't just write code — engineer solutions.                       ║
-║    Don't just ship features — solve real problems.                   ║
-║    Don't just learn — build, break, and rebuild better."            ║
-║                                                                      ║
-║                                          — Taohid Bhuiyan           ║
-╚══════════════════════════════════════════════════════════════════════╝
+  ┌──────────────────────────────────────────────────────────────────────────────┐
+  │                                                                              │
+  │   " We have seen that computer programming is an art, because it applies    │
+  │     accumulated knowledge to the world, because it requires skill and        │
+  │     ingenuity, and especially because it produces objects of beauty. "       │
+  │                                                                              │
+  │                                                      — Donald E. Knuth       │
+  │                                                                              │
+  └──────────────────────────────────────────────────────────────────────────────┘
 ```
 
 <br/>
 
-| 💡 Principle | 🔍 What it means to me |
+| 🧭 How I Work | 🔍 What it means |
 |:---|:---|
-| **Ship early, improve always** | Real feedback beats perfect planning |
-| **Depth over breadth** | Understand the system, not just the syntax |
-| **Code is communication** | Written for humans first, machines second |
-| **Build with purpose** | Every project solves a real problem |
+| **Ship early. Refine always.** | Real-world feedback beats infinite planning |
+| **Depth before breadth** | Understand the system, not just the syntax |
+| **Code is a craft** | Written for humans first, machines second |
+| **Build with purpose** | Every line of code should solve a real problem |
+| **Fail fast. Learn faster.** | Broken experiments are still experiments |
+
+</div>
+
+<br/>
+
+<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%">
+
+---
+
+## ⚡ Fun Facts
+
+<div align="center">
+
+```
+  🚀  Launched a tool that got 3,000+ hits in its first day — before finishing my coffee.
+  🤖  Built a farming robot while still learning how the university WiFi works.
+  🧠  Debugged a production Node.js auth flow at 2 AM and called it "fun".
+  🎓  Teaching in an Electronics Lab while still being a student myself.
+  🏆  Got shortlisted for a national ICT award with a team project I genuinely loved.
+  💡  Believe the best code is the kind you delete later because you built it right.
+```
 
 </div>
 
@@ -275,7 +340,7 @@ Generator-based algorithm visualizer, animating **6 classic sorting algorithms**
 
 <br/><br/>
 
-<img src="https://github-readme-stats.vercel.app/api?username=TaohidBhuiyan&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=7C3AED&icon_color=0A66C2&text_color=c9d1d9&rank_icon=github&show=reviews,discussions_started,prs_merged" alt="GitHub Stats" width="49%"/>
+<img src="https://github-readme-stats.vercel.app/api?username=TaohidBhuiyan&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=7C3AED&icon_color=0A66C2&text_color=c9d1d9&rank_icon=github" alt="GitHub Stats" width="49%"/>
 &nbsp;
 <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=TaohidBhuiyan&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=7C3AED&text_color=c9d1d9&langs_count=8" alt="Top Languages" width="41%"/>
 
@@ -285,11 +350,10 @@ Generator-based algorithm visualizer, animating **6 classic sorting algorithms**
 
 <br/><br/>
 
-<!-- Snake animation -->
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/TaohidBhuiyan/TaohidBhuiyan/output/github-snake-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/TaohidBhuiyan/TaohidBhuiyan/output/github-snake.svg" />
-  <img alt="GitHub contribution snake animation" src="https://raw.githubusercontent.com/TaohidBhuiyan/TaohidBhuiyan/output/github-snake.svg" width="90%"/>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/TaohidBhuiyan/TaohidBhuiyan/output/github-snake-dark.svg"/>
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/TaohidBhuiyan/TaohidBhuiyan/output/github-snake.svg"/>
+  <img alt="GitHub Snake Animation" src="https://raw.githubusercontent.com/TaohidBhuiyan/TaohidBhuiyan/output/github-snake.svg" width="90%"/>
 </picture>
 
 </div>
@@ -306,7 +370,7 @@ Generator-based algorithm visualizer, animating **6 classic sorting algorithms**
 
 <br/>
 
-[![Portfolio](https://img.shields.io/badge/🌍_Visit_Portfolio-taohidbhuiyan.vercel.app-7C3AED?style=for-the-badge&logoColor=white)](https://taohidbhuiyan.vercel.app/)
+[![Portfolio](https://img.shields.io/badge/🌍_Visit_Portfolio-taohidbhuiyan.vercel.app-7C3AED?style=for-the-badge)](https://taohidbhuiyan.vercel.app/)
 &nbsp;
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Let's_Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://bd.linkedin.com/in/taohid-bhuiyan-7a375b344)
 &nbsp;
@@ -318,10 +382,15 @@ Generator-based algorithm visualizer, animating **6 classic sorting algorithms**
 
 <br/><br/>
 
-*Open to internships, collaborations, and building things that actually matter.* 🤝
+```
+  ════════════════════════════════════════════════════════
+   Open to internships, collaborations & building things 
+   that actually matter. Let's create something great 🤝
+  ════════════════════════════════════════════════════════
+```
 
 <br/>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0A66C2,30:2563EB,70:6D28D9,100:7C3AED&height=130&section=footer" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0A66C2,30:2563EB,70:6D28D9,100:7C3AED&height=140&section=footer" width="100%"/>
 
 </div>
